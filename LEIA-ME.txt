@@ -1,0 +1,16 @@
+COMO GERAR O APK DA ÚLTIMA ZONA (grátis, sem instalar nada no PC)
+
+1. Crie uma conta em github.com (se ainda não tiver).
+2. Clique em New repository, dê o nome "ultima-zona" e crie.
+3. Clique em "uploading an existing file" e envie TODO o conteúdo desta pasta
+   (package.json, capacitor.config.json, a pasta www e a pasta .github).
+   Se a pasta .github não aparecer no envio: clique em Add file > Create new file,
+   digite o nome  .github/workflows/build.yml  e cole o conteúdo de build-apk.yml.txt.
+4. Vá na aba Actions. O build roda sozinho (ou clique em "Build APK" > Run workflow).
+5. Espere uns 5 a 10 minutos. Abra o build concluído e baixe o arquivo
+   "ultima-zona-apk" (fica no final da página, em Artifacts). Dentro do zip está o app-debug.apk.
+6. Passe o APK para o celular e instale (o Android vai pedir para permitir
+   "instalar apps de fontes desconhecidas").
+
+Esse APK é de teste (debug). Para publicar na Play Store é preciso gerar uma versão
+assinada (.aab) em outra etapa.
